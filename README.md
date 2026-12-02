@@ -29,7 +29,6 @@
 | 作品名稱 | 功能說明 | 模擬連結 |
 |---|---|---|
 | Arduino 八組開關與 LED 對應控制 | 讀取八組開關狀態，分別控制對應 LED 的亮滅。 | [Tinkercad](https://www.tinkercad.com/things/f2fIiHovD1c) |
-| Arduino 類比／數位輸入切換與四位數顯示控制 | 整合類比與數位輸入，透過模式切換及資料轉換，將輸入數值顯示於四位數七段顯示器。 | [Tinkercad](https://www.tinkercad.com/things/2it4JWUdC5h-arduino-?sharecode=kbhlsxwNo6pyob9InLH-4qYFepuOljtkcTS0ExE45fM) |
 | Arduino 類比／數位輸入切換與七段顯示器控制 | 整合不同輸入來源與顯示模式，透過 Shift Register 傳輸資料至四位數七段顯示器。 | [Tinkercad](https://www.tinkercad.com/things/2DvAabcbXW3-) |
 
 ### 3. 七段顯示器與資料處理
