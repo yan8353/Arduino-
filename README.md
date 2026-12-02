@@ -7,7 +7,6 @@
 | 開發板 | Arduino Uno |
 | 程式語言 | C++ |
 | 模擬平台 | Tinkercad Circuits |
-| 開發內容 | 電子電路、數位輸入輸出、顯示控制 |
 
 ## 學習重點
 
@@ -22,16 +21,8 @@
 
 ## 使用技術
 
-- Arduino Uno
-- C++
-- GPIO
-- ADC
-- Array
-- For Loop
-- Conditional Logic
-- Enum
-- 7-Segment Display
-- Multiplexing
-- Shift Register
-- `shiftOut()`
-- Tinkercad Circuits
+- Arduino 程式開發
+- 電子電路設計與模擬
+- 數位訊號與類比訊號處理
+- 輸入輸出控制
+- 顯示器控制與資料傳輸
